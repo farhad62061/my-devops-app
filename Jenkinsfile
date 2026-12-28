@@ -1,14 +1,14 @@
 pipeline {
     agent any
     environment {
-        IMAGE_NAME = "ahadad212@gmail.com/my-devops-app"
+        IMAGE_NAME = "farhad62061/my-devops-app"
     }
     stages {
         stage('1. Checkout Code') {
             steps {
                 git branch: 'main',
                     credentialsId: 'github',
-                    url: 'https://github.com/ahadad212@gmail.com/my-devops-app.git'
+                    url: 'https://github.com/farhad62061/my-devops-app.git'
             }
         }
         stage('2. Build Docker Image') {
